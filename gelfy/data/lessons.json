@@ -1,0 +1,302 @@
+[
+  {
+    "section": "1",
+    "file": "1.md",
+    "title": "Are you ready?",
+    "chapter": "1",
+    "chapterTitle": "Preliminaries",
+    "html": "problems/1.html",
+    "download": "lessons/1.md",
+    "groups": 12
+  },
+  {
+    "section": "2.2",
+    "file": "2-02.md",
+    "title": "Limit of a Function",
+    "chapter": "2",
+    "chapterTitle": "Limits",
+    "html": "problems/2-02.html",
+    "download": "lessons/2-02.md",
+    "groups": 8
+  },
+  {
+    "section": "2.3",
+    "file": "2-03.md",
+    "title": "The Limit Laws",
+    "chapter": "2",
+    "chapterTitle": "Limits",
+    "html": "problems/2-03.html",
+    "download": "lessons/2-03.md",
+    "groups": 12
+  },
+  {
+    "section": "2.4",
+    "file": "2-04.md",
+    "title": "Continuity",
+    "chapter": "2",
+    "chapterTitle": "Limits",
+    "html": "problems/2-04.html",
+    "download": "lessons/2-04.md",
+    "groups": 11
+  },
+  {
+    "section": "3.1",
+    "file": "3-01.md",
+    "title": "Defining the Derivative",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-01.html",
+    "download": "lessons/3-01.md",
+    "groups": 11
+  },
+  {
+    "section": "3.2",
+    "file": "3-02.md",
+    "title": "The Derivative as a Function",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-02.html",
+    "download": "lessons/3-02.md",
+    "groups": 9
+  },
+  {
+    "section": "3.3",
+    "file": "3-03.md",
+    "title": "Differentiation Rules",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-03.html",
+    "download": "lessons/3-03.md",
+    "groups": 12
+  },
+  {
+    "section": "3.4",
+    "file": "3-04.md",
+    "title": "Derivative as a Rate of Change",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-04.html",
+    "download": "lessons/3-04.md",
+    "groups": 9
+  },
+  {
+    "section": "3.5",
+    "file": "3-05.md",
+    "title": "Derivatives of Trigonometric Functions",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-05.html",
+    "download": "lessons/3-05.md",
+    "groups": 10
+  },
+  {
+    "section": "3.6",
+    "file": "3-06.md",
+    "title": "Chain Rule",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-06.html",
+    "download": "lessons/3-06.md",
+    "groups": 12
+  },
+  {
+    "section": "3.7",
+    "file": "3-07.md",
+    "title": "Derivatives of Inverse Functions",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-07.html",
+    "download": "lessons/3-07.md",
+    "groups": 10
+  },
+  {
+    "section": "3.8",
+    "file": "3-08.md",
+    "title": "Implicit Differentiation",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-08.html",
+    "download": "lessons/3-08.md",
+    "groups": 10
+  },
+  {
+    "section": "3.9",
+    "file": "3-09.md",
+    "title": "Exponential and Log Derivatives",
+    "chapter": "3",
+    "chapterTitle": "Derivatives",
+    "html": "problems/3-09.html",
+    "download": "lessons/3-09.md",
+    "groups": 12
+  },
+  {
+    "section": "4.1",
+    "file": "4-01.md",
+    "title": "Related Rates",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-01.html",
+    "download": "lessons/4-01.md",
+    "groups": 10
+  },
+  {
+    "section": "4.2",
+    "file": "4-02.md",
+    "title": "Linear Approximations and Differentials",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-02.html",
+    "download": "lessons/4-02.md",
+    "groups": 10
+  },
+  {
+    "section": "4.3",
+    "file": "4-03.md",
+    "title": "Maxima and Minima",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-03.html",
+    "download": "lessons/4-03.md",
+    "groups": 11
+  },
+  {
+    "section": "4.4",
+    "file": "4-04.md",
+    "title": "The Mean Value Theorem",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-04.html",
+    "download": "lessons/4-04.md",
+    "groups": 10
+  },
+  {
+    "section": "4.5",
+    "file": "4-05.md",
+    "title": "Derivatives and the Shape of a Graph",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-05.html",
+    "download": "lessons/4-05.md",
+    "groups": 12
+  },
+  {
+    "section": "4.6",
+    "file": "4-06.md",
+    "title": "Limits at Infinity and Asymptotes",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-06.html",
+    "download": "lessons/4-06.md",
+    "groups": 12
+  },
+  {
+    "section": "4.7",
+    "file": "4-07.md",
+    "title": "Applied Optimization Problems",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-07.html",
+    "download": "lessons/4-07.md",
+    "groups": 10
+  },
+  {
+    "section": "4.8",
+    "file": "4-08.md",
+    "title": "L'Hopital's Rule and Indeterminate Forms",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-08.html",
+    "download": "lessons/4-08.md",
+    "groups": 12
+  },
+  {
+    "section": "4.10",
+    "file": "4-10.md",
+    "title": "Antiderivatives",
+    "chapter": "4",
+    "chapterTitle": "Applications of Derivatives",
+    "html": "problems/4-10.html",
+    "download": "lessons/4-10.md",
+    "groups": 12
+  },
+  {
+    "section": "5.1",
+    "file": "5-01.md",
+    "title": "Approximating Areas",
+    "chapter": "5",
+    "chapterTitle": "Integration",
+    "html": "problems/5-01.html",
+    "download": "lessons/5-01.md",
+    "groups": 12
+  },
+  {
+    "section": "5.2",
+    "file": "5-02.md",
+    "title": "The Definite Integral",
+    "chapter": "5",
+    "chapterTitle": "Integration",
+    "html": "problems/5-02.html",
+    "download": "lessons/5-02.md",
+    "groups": 12
+  },
+  {
+    "section": "5.3",
+    "file": "5-03.md",
+    "title": "The Fundamental Theorem of Calculus",
+    "chapter": "5",
+    "chapterTitle": "Integration",
+    "html": "problems/5-03.html",
+    "download": "lessons/5-03.md",
+    "groups": 11
+  },
+  {
+    "section": "5.4",
+    "file": "5-04.md",
+    "title": "Integration Formulas and the Net Change Theorem",
+    "chapter": "5",
+    "chapterTitle": "Integration",
+    "html": "problems/5-04.html",
+    "download": "lessons/5-04.md",
+    "groups": 9
+  },
+  {
+    "section": "5.5",
+    "file": "5-05.md",
+    "title": "Substitution",
+    "chapter": "5",
+    "chapterTitle": "Integration",
+    "html": "problems/5-05.html",
+    "download": "lessons/5-05.md",
+    "groups": 12
+  },
+  {
+    "section": "5.6",
+    "file": "5-06.md",
+    "title": "Integrals Involving Exponentials and Logarithms",
+    "chapter": "5",
+    "chapterTitle": "Integration",
+    "html": "problems/5-06.html",
+    "download": "lessons/5-06.md",
+    "groups": 12
+  },
+  {
+    "section": "5.7",
+    "file": "5-07.md",
+    "title": "Integrals Resulting in Inverse Trigonometric Functions",
+    "chapter": "5",
+    "chapterTitle": "Integration",
+    "html": "problems/5-07.html",
+    "download": "lessons/5-07.md",
+    "groups": 7
+  },
+  {
+    "section": "6.1",
+    "file": "6-01.md",
+    "title": "Area Between Two Curves",
+    "chapter": "6",
+    "chapterTitle": "Applications of Integration",
+    "html": "problems/6-01.html",
+    "download": "lessons/6-01.md",
+    "groups": 12
+  }
+]
